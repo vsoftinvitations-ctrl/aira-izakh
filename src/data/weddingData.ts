@@ -163,7 +163,7 @@ export const weddingData: BaptismData = {
     },
     {
       id: 2,
-      url: "/images/C5D92B1D-7403-44AC-8D5C-CCC0575037A5_1_201_a.jpeg",
+      url: "/images/C2B18147-6480-493D-AC08-0A486FB1F196.jpeg",
       title: "Aira Twinkle & Izakh Titto",
       caption: "God's Little Blessings",
       aspectRatio: "portrait",
@@ -191,7 +191,7 @@ export const weddingData: BaptismData = {
     },
     {
       id: 6,
-      url: "/images/C2B18147-6480-493D-AC08-0A486FB1F196.jpeg",
+      url: "/images/C5D92B1D-7403-44AC-8D5C-CCC0575037A5_1_201_a.jpeg",
       title: "Aira Twinkle & Izakh Titto",
       caption: "Filled with Love",
       aspectRatio: "portrait",

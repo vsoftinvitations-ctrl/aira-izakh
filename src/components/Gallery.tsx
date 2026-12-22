@@ -11,7 +11,7 @@ const galleryPhotos = [
     objectPosition: "object-[center_40%]",
   },
   {
-    src: "/images/C5D92B1D-7403-44AC-8D5C-CCC0575037A5_1_201_a.jpeg",
+    src: "/images/C2B18147-6480-493D-AC08-0A486FB1F196.jpeg",
     alt: "Aira Twinkle & Izakh Titto - God's Little Blessings",
     caption: "God's Little Blessings",
     tag: "02",
@@ -29,7 +29,7 @@ const galleryPhotos = [
     alt: "Aira Twinkle & Izakh Titto - Little Angels",
     caption: "Little Angels",
     tag: "04",
-    objectPosition: "object-[center_45%]",
+    objectPosition: "object-[center_12%]",
   },
   {
     src: "/images/69A22DCB-6B27-4F4A-8CBD-EB0D388AA925.jpeg",
@@ -39,11 +39,11 @@ const galleryPhotos = [
     objectPosition: "object-[center_45%]",
   },
   {
-    src: "/images/C2B18147-6480-493D-AC08-0A486FB1F196.jpeg",
+    src: "/images/C5D92B1D-7403-44AC-8D5C-CCC0575037A5_1_201_a.jpeg",
     alt: "Aira Twinkle & Izakh Titto - Filled with Love",
     caption: "Filled with Love",
     tag: "06",
-    objectPosition: "object-[center_40%]",
+    objectPosition: "object-[center_20%]",
   },
 ];
 
