@@ -15,12 +15,12 @@ export const InvitationCardReveal: React.FC = () => {
         {/* Background Shade / Watermark Image */}
         <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
           <img
-            src="/images/bride.png"
-            alt="Couple portrait shade"
-            className="w-full h-full object-cover object-[35%_72%] opacity-45 filter contrast-110 brightness-105"
+            src="/images/image copy 4.png"
+            alt="Holy Baptism floral shade"
+            className="w-full h-full object-cover object-top opacity-65 filter contrast-105 brightness-105"
           />
           {/* Subtle Soft Cream Wash for balanced contrast and clear image visibility */}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#FDFBF7]/50 via-[#FDFBF7]/20 to-[#FDFBF7]/55" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#FDFBF7]/15 via-[#FDFBF7]/20 to-[#FDFBF7]/55" />
         </div>
 
         {/* Fine Inner Double Gold Border */}
@@ -30,11 +30,11 @@ export const InvitationCardReveal: React.FC = () => {
         {/* Top Subtitle */}
         <div className="relative z-10 flex flex-col items-center justify-center mb-6">
           <p className="text-xs sm:text-sm tracking-[0.3em] text-[#C5A059] font-medium uppercase">
-            With the Blessings of Our Families
+            {weddingData.heading}
           </p>
         </div>
 
-        {/* Couple Names */}
+        {/* Babies' Names */}
         <div className="relative z-10 my-8">
           <h1 className="font-calligraphy text-4xl sm:text-6xl text-[#3A2E2B] font-normal tracking-wide leading-relaxed mb-1">
             {weddingData.couple.groomShort}
@@ -50,7 +50,7 @@ export const InvitationCardReveal: React.FC = () => {
         {/* Invitation Text */}
         <div className="relative z-10 max-w-md mx-auto my-8">
           <p className="font-serif text-sm sm:text-lg italic text-[#5C534E] leading-relaxed">
-            Request the honour of your presence as they begin their new journey together in Christ.
+            Join us as they receive God’s blessings and begin their beautiful journey of faith.
           </p>
         </div>
 

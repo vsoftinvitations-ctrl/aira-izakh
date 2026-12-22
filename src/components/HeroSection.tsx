@@ -3,8 +3,8 @@ import { motion } from "framer-motion";
 import { weddingData } from "../data/weddingData";
 
 const heroImages = [
-  { src: "/images/2.jpeg", objectPosition: "object-[center_55%]" },
-  { src: "/images/bride.png", objectPosition: "object-[35%_72%]" },
+  { src: "/images/image copy 2.png", objectPosition: "object-[center_18%]" },
+  { src: "/images/image copy 3.png", objectPosition: "object-[center_30%]" },
 ];
 
 export const HeroSection: React.FC = () => {
@@ -24,7 +24,7 @@ export const HeroSection: React.FC = () => {
       {/* Container Card */}
       <div className="relative w-full max-w-5xl rounded-lg overflow-hidden border border-[#C5A059]/30 shadow-2xl bg-[#FDFBF7]">
         <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[600px]">
-          {/* Couple Image Column (7 cols) - Fixed frame container */}
+          {/* Showcase Image Column (7 cols) - Fixed frame container */}
           <div className="lg:col-span-7 relative min-h-[400px] lg:min-h-[600px] w-full h-full overflow-hidden group">
             {/* 3-Image Smooth Crossfade Carousel */}
             {heroImages.map((image, index) => (
@@ -55,7 +55,7 @@ export const HeroSection: React.FC = () => {
               className="text-left"
             >
               <p className="text-xs tracking-[0.3em] font-semibold text-[#C5A059] uppercase mb-4 text-left">
-                Are Getting Married
+                {weddingData.heading}
               </p>
               
               <div className="inline-flex flex-col items-start">

@@ -1,6 +1,6 @@
 import React, { useEffect, useId, useMemo, useRef, useState } from "react";
 import { motion } from "framer-motion";
-import { CalendarPlus, Check, ChevronDown, Download, ExternalLink, Heart, X } from "lucide-react";
+import { CalendarPlus, Check, ChevronDown, Download, ExternalLink, Heart, WandSparkles, X } from "lucide-react";
 import { weddingData } from "../data/weddingData";
 
 interface RsvpEntry {
@@ -11,7 +11,7 @@ interface RsvpEntry {
   submittedAt: string;
 }
 
-const RSVP_STORAGE_KEY = "jiya-jobit-rsvp-v1";
+const RSVP_STORAGE_KEY = "aira-izakh-baptism-rsvp-v1";
 const WEEKDAYS = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
 
 function formatIcsUtc(date: Date): string {
@@ -24,10 +24,10 @@ function escapeIcsText(value: string): string {
 
 function buildCalendarDetails() {
   const start = new Date(weddingData.wedding.rawDate);
-  const end = new Date(start.getTime() + 3 * 60 * 60 * 1000); // 3-hour ceremony window
-  const title = `${weddingData.couple.groom} & ${weddingData.couple.bride} — Wedding Ceremony`;
+  const end = new Date(start.getTime() + 4 * 60 * 60 * 1000); // Baptism & Reception window
+  const title = `${weddingData.couple.groom} & ${weddingData.couple.bride} — The Holy Baptism`;
   const location = `${weddingData.wedding.venue}, ${weddingData.wedding.location}`;
-  const description = `Join us to celebrate the wedding of ${weddingData.couple.bride} and ${weddingData.couple.groom} on ${weddingData.wedding.date} at ${weddingData.wedding.time}.\nLocation: ${weddingData.wedding.mapsUrl}`;
+  const description = `Join us to celebrate the Holy Baptism of ${weddingData.couple.groom} and ${weddingData.couple.bride} on ${weddingData.wedding.date} at ${weddingData.wedding.time}.\nLocation: ${weddingData.wedding.mapsUrl}`;
 
   const googleParams = new URLSearchParams({
     action: "TEMPLATE",
@@ -40,11 +40,11 @@ function buildCalendarDetails() {
   const icsLines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Jiya & Jobit Wedding//EN",
+    "PRODID:-//Aira & Izakh Baptism//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VEVENT",
-    `UID:jiya-jobit-wedding-${start.getTime()}@wedding`,
+    `UID:aira-izakh-baptism-${start.getTime()}@baptism`,
     `DTSTAMP:${formatIcsUtc(new Date())}`,
     `DTSTART:${formatIcsUtc(start)}`,
     `DTEND:${formatIcsUtc(end)}`,
@@ -88,6 +88,7 @@ export const SaveTheDateCard: React.FC = () => {
   const [attending, setAttending] = useState<"yes" | "no">(rsvp?.attending ?? "yes");
   const [guests, setGuests] = useState<number>(rsvp?.guests ?? 1);
   const [note, setNote] = useState(rsvp?.note ?? "");
+  const [noteSuggestionIdx, setNoteSuggestionIdx] = useState(0);
   const [nameError, setNameError] = useState("");
   const [justSubmitted, setJustSubmitted] = useState(false);
   const [lastWhatsappUrl, setLastWhatsappUrl] = useState("");
@@ -172,7 +173,7 @@ export const SaveTheDateCard: React.FC = () => {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = "jobit-jiya-wedding.ics";
+    link.download = "aira-izakh-baptism.ics";
     document.body.appendChild(link);
     link.click();
     link.remove();
@@ -187,6 +188,13 @@ export const SaveTheDateCard: React.FC = () => {
     }
     setNameError("");
     return true;
+  };
+
+  const handleInsertNoteSuggestion = () => {
+    const nextWish =
+      weddingData.suggestedWishes[noteSuggestionIdx % weddingData.suggestedWishes.length];
+    setNote(nextWish);
+    setNoteSuggestionIdx((prev) => prev + 1);
   };
 
   const handleRsvpSubmit = (e: React.FormEvent<HTMLFormElement>) => {
@@ -218,7 +226,7 @@ export const SaveTheDateCard: React.FC = () => {
         ? `Joyfully Joining (${entry.guests} ${entry.guests === 1 ? "Guest" : "Guests"})`
         : "Unable to Join";
     const lines = [
-      `*Wedding RSVP for ${weddingData.couple.brideShort} & ${weddingData.couple.groomShort}* \u{1F90D}`,
+      `*Baptism RSVP for ${weddingData.couple.groomShort} & ${weddingData.couple.brideShort}* \u{1F90D}`,
       "",
       `*Name:* ${entry.name}`,
       `*Presence:* ${statusLine}`,
@@ -291,7 +299,7 @@ export const SaveTheDateCard: React.FC = () => {
                   return (
                     <div
                       key={dayNumber}
-                      aria-label={`${weddingData.wedding.date} — Wedding Day`}
+                      aria-label={`${weddingData.wedding.date} — Holy Baptism Day`}
                       className="relative flex items-center justify-center h-7 w-7 sm:h-8 sm:w-8"
                     >
                       <Heart
@@ -552,20 +560,32 @@ export const SaveTheDateCard: React.FC = () => {
             )}
 
             <div>
-              <label
-                htmlFor={noteId}
-                className="block text-xs font-semibold tracking-wider uppercase text-[#3A2E2B] mb-1.5"
-              >
-                Notes
-              </label>
-              <input
+              <div className="flex items-center justify-between gap-2 mb-1.5">
+                <label
+                  htmlFor={noteId}
+                  className="block text-xs font-semibold tracking-wider uppercase text-[#3A2E2B]"
+                >
+                  Notes &amp; Wishes
+                </label>
+                <button
+                  type="button"
+                  onClick={handleInsertNoteSuggestion}
+                  title="Insert a suggested baptism blessing"
+                  aria-label="Insert a suggested baptism blessing"
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#FAF7F2] border border-[#C5A059]/40 text-[11px] font-medium text-[#3A2E2B] hover:bg-[#C5A059] hover:text-white transition-colors cursor-pointer"
+                >
+                  <WandSparkles className="w-3.5 h-3.5" />
+                  <span>Suggest Wish</span>
+                </button>
+              </div>
+              <textarea
                 id={noteId}
                 name="note"
-                type="text"
+                rows={2}
                 value={note}
                 onChange={(e) => setNote(e.target.value)}
-                placeholder="Add a note or message for the couple"
-                className="wedding-input w-full rounded-lg border border-[#C5A059]/50 px-3.5 py-2.5 text-base bg-white text-[#3A2E2B] placeholder:text-[#5C534E]/60 min-h-[48px]"
+                placeholder="Add your wishes or a note for the little ones"
+                className="wedding-input w-full rounded-lg border border-[#C5A059]/50 px-3.5 py-2.5 text-base bg-white text-[#3A2E2B] placeholder:text-[#5C534E]/60 min-h-[72px] resize-y"
               />
             </div>
 

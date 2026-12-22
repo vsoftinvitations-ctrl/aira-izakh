@@ -20,10 +20,10 @@ export const ReceptionSection: React.FC = () => {
           <div className="md:col-span-6 p-6 sm:p-10 flex flex-col justify-between text-center md:text-left bg-[#FDFBF7] order-2 md:order-1">
             <div>
               <p className="text-xs tracking-[0.3em] text-[#C5A059] font-medium uppercase mb-2">
-                Festive Gathering
+                Joyful Celebration
               </p>
               <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#3A2E2B] font-semibold tracking-wide mb-6 uppercase">
-                WEDDING RECEPTION
+                BAPTISM RECEPTION
               </h2>
 
               <div className="space-y-4 mb-8 text-[#3A2E2B]">

@@ -29,10 +29,10 @@ export const WeddingCeremony: React.FC = () => {
           <div className="md:col-span-6 p-6 sm:p-10 flex flex-col justify-between text-center md:text-left bg-[#FDFBF7]">
             <div>
               <p className="text-xs tracking-[0.3em] text-[#C5A059] font-medium uppercase mb-2">
-                Sacred Nuptial Covenant
+                Sacrament of Baptism
               </p>
               <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#3A2E2B] font-semibold tracking-wide mb-6 uppercase">
-                THE WEDDING CEREMONY
+                THE BAPTISM CEREMONY
               </h2>
 
               <div className="space-y-4 mb-8 text-[#3A2E2B]">

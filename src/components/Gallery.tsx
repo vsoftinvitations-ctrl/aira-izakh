@@ -4,39 +4,46 @@ import { X, ZoomIn, ChevronLeft, ChevronRight } from "lucide-react";
 
 const galleryPhotos = [
   {
-    src: "/images/639235E5-FE20-4235-98A4-0FA0E85795B7.jpeg",
-    alt: "Jobit & Jiya - Hand in Hand",
-    caption: "Hand in Hand",
+    src: "/images/720FD455-141B-46E1-9FC5-D300B9456559.jpeg",
+    alt: "Aira Twinkle & Izakh Titto - Precious Moments",
+    caption: "Precious Moments",
     tag: "01",
-    objectPosition: "object-[center_55%]",
+    objectPosition: "object-[center_40%]",
   },
   {
-    src: "/images/0221CF51-A399-4BDA-94DA-B7A304FA9128.jpeg",
-    alt: "Jobit & Jiya - Nature Portrait",
-    caption: "Cherished Moments",
+    src: "/images/C5D92B1D-7403-44AC-8D5C-CCC0575037A5_1_201_a.jpeg",
+    alt: "Aira Twinkle & Izakh Titto - God's Little Blessings",
+    caption: "God's Little Blessings",
     tag: "02",
-    objectPosition: "object-[center_72%]",
+    objectPosition: "object-[center_20%]",
   },
   {
-    src: "/images/92178A34-DD87-4C44-9411-463FE1750CB8.jpeg",
-    alt: "Jobit & Jiya - Dance of Love",
-    caption: "Joy in Every Step",
+    src: "/images/2F35C8E6-E12A-414D-9198-4CE9EBD752AC.jpeg",
+    alt: "Aira Twinkle & Izakh Titto - Joy & Grace",
+    caption: "Joy & Grace",
     tag: "03",
-    objectPosition: "object-[center_60%]",
+    objectPosition: "object-[center_45%]",
   },
   {
-    src: "/images/09D79C5D-389C-448A-B8A9-783952CB996C.jpeg",
-    alt: "Jobit & Jiya - Moments of Joy",
-    caption: "The Journey Begins",
+    src: "/images/9CEB6FA7-3CA0-4145-8E09-28A387830E8D_1_201_a.jpeg",
+    alt: "Aira Twinkle & Izakh Titto - Little Angels",
+    caption: "Little Angels",
     tag: "04",
-    objectPosition: "object-[center_62%]",
+    objectPosition: "object-[center_45%]",
   },
   {
-    src: "/images/B073DE83-81A6-49F3-973F-35DC5AD0C31B.jpeg",
-    alt: "Jobit & Jiya - Forever Together",
-    caption: "Forever Together",
+    src: "/images/69A22DCB-6B27-4F4A-8CBD-EB0D388AA925.jpeg",
+    alt: "Aira Twinkle & Izakh Titto - Journey of Faith",
+    caption: "Journey of Faith",
     tag: "05",
-    objectPosition: "object-[center_52%]",
+    objectPosition: "object-[center_45%]",
+  },
+  {
+    src: "/images/C2B18147-6480-493D-AC08-0A486FB1F196.jpeg",
+    alt: "Aira Twinkle & Izakh Titto - Filled with Love",
+    caption: "Filled with Love",
+    tag: "06",
+    objectPosition: "object-[center_40%]",
   },
 ];
 
@@ -157,7 +164,7 @@ export const Gallery: React.FC = () => {
             Moments &amp; Memories
           </p>
           <h2 className="font-serif text-2xl sm:text-4xl md:text-5xl text-[#3A2E2B] font-semibold tracking-wide">
-            WEDDING GALLERY
+            CELEBRATION GALLERY
           </h2>
           <div className="w-14 sm:w-20 h-[1px] bg-[#C5A059] mx-auto mt-2 sm:mt-3" />
         </div>

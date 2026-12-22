@@ -178,12 +178,12 @@ export const EnvelopeOpening: React.FC<EnvelopeOpeningProps> = ({
         minHeight: "-webkit-fill-available",
       }}
     >
-      {/* Background Bride Image Layer (Full visual showcase initially) */}
+      {/* Background Showcase Image Layer (Full visual showcase initially) */}
       <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
         <img
-          src="/images/2.jpeg"
-          alt={weddingData.couple.bride}
-          className="w-full h-full object-cover object-[center_55%] opacity-100 filter brightness-100 transition-all duration-500"
+          src="/images/image copy.png"
+          alt={`${weddingData.couple.groom} & ${weddingData.couple.bride}`}
+          className="w-full h-full object-cover object-top opacity-100 filter brightness-100 transition-all duration-500"
         />
         {/* Soft Bottom-Only Gradient Overlay (Top to middle is 100% clear; down side has soft fade for button & text) */}
         <div className="absolute inset-x-0 bottom-0 h-[45%] bg-gradient-to-b from-transparent via-[#FAF7F2]/40 to-[#FAF7F2]/90 pointer-events-none" />
@@ -203,7 +203,7 @@ export const EnvelopeOpening: React.FC<EnvelopeOpeningProps> = ({
         <div className="w-full h-full border-b border-r border-[#C5A059]/50" />
       </div>
 
-      {/* INITIAL SHOWCASE: COUPLE NAME & TAP BUTTON (Visible before tap at the bottom) */}
+      {/* INITIAL SHOWCASE: BABIES' NAMES & TAP BUTTON (Visible before tap at the bottom) */}
       <div
         ref={textPromptRef}
         className="relative z-40 text-center w-full max-w-lg mx-auto flex flex-col items-center justify-end shrink-0 px-4 pointer-events-auto"
@@ -214,7 +214,7 @@ export const EnvelopeOpening: React.FC<EnvelopeOpeningProps> = ({
         }}
       >
         <h1
-          className="font-calligraphy text-[clamp(1.75rem,7.5vw,3.75rem)] font-normal text-[#3A2E2B] tracking-normal mb-2.5 sm:mb-4 drop-shadow-sm whitespace-nowrap leading-tight select-none"
+          className="font-britani text-[clamp(1.5rem,5.8vw,3.35rem)] font-normal text-[#3A2E2B] tracking-normal mb-3 sm:mb-4 drop-shadow-sm leading-snug py-1 select-none"
           style={{
             colorScheme: "only light",
             forcedColorAdjust: "none",
@@ -261,9 +261,9 @@ export const EnvelopeOpening: React.FC<EnvelopeOpeningProps> = ({
             {/* Background Watermark Shade */}
             <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
               <img
-                src="/images/bride.png"
+                src="/images/image copy.png"
                 alt="Shade"
-                className="w-full h-full object-cover object-[35%_72%] opacity-45 filter contrast-110 brightness-105"
+                className="w-full h-full object-cover object-[center_7%] opacity-45 filter contrast-110 brightness-105"
               />
               <div className="absolute inset-0 bg-gradient-to-b from-[#FDFBF7]/50 via-[#FDFBF7]/20 to-[#FDFBF7]/55" />
             </div>
@@ -271,7 +271,7 @@ export const EnvelopeOpening: React.FC<EnvelopeOpeningProps> = ({
             {/* Card Content Header */}
             <div className="relative z-10">
               <p className="text-[8px] sm:text-xs tracking-[0.2em] sm:tracking-[0.25em] text-[#C5A059] font-medium uppercase mb-0.5 sm:mb-1">
-                With the blessings of our families
+                {weddingData.heading}
               </p>
               <div className="w-6 sm:w-8 h-[1px] bg-[#C5A059]/40 mx-auto my-1" />
               <h2 className="font-calligraphy text-lg sm:text-2xl text-[#3A2E2B] font-normal tracking-wide leading-tight">
@@ -286,7 +286,7 @@ export const EnvelopeOpening: React.FC<EnvelopeOpeningProps> = ({
             {/* Card Content Middle */}
             <div className="relative z-10 my-1">
               <p className="text-[9px] sm:text-xs font-serif italic text-[#5C534E] leading-tight">
-                Request the honour of your presence as they begin their new journey together in Christ.
+                Join us as they receive God’s blessings and begin their beautiful journey of faith.
               </p>
             </div>
 

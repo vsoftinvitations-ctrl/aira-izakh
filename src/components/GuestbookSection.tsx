@@ -10,14 +10,7 @@ interface GuestWish {
   createdAt: string;
 }
 
-const GUESTBOOK_STORAGE_KEY = "jiya-jobit-guestbook-v1";
-
-const SUGGESTED_WISHES = [
-  `Wishing ${weddingData.couple.brideShort} & ${weddingData.couple.groomShort} a lifetime of love, joy, and God's abundant blessings together!`,
-  `Congratulations ${weddingData.couple.groomShort} & ${weddingData.couple.brideShort}! May Christ always be the center of your home and marriage.`,
-  `So happy to celebrate your special day! Wishing you endless happiness and grace as you begin forever together.`,
-  `May your love grow deeper with every passing year. Heartfelt prayers and blessings to ${weddingData.couple.brideShort} & ${weddingData.couple.groomShort}!`,
-];
+const GUESTBOOK_STORAGE_KEY = "aira-izakh-baptism-guestbook-v1";
 
 export const GuestbookCard: React.FC = () => {
   const headingId = useId();
@@ -47,7 +40,8 @@ export const GuestbookCard: React.FC = () => {
   });
 
   const handleInsertWishSuggestion = () => {
-    const nextWish = SUGGESTED_WISHES[suggestionIdx % SUGGESTED_WISHES.length];
+    const nextWish =
+      weddingData.suggestedWishes[suggestionIdx % weddingData.suggestedWishes.length];
     setWishes(nextWish);
     setSuggestionIdx((prev) => prev + 1);
     setErrors((prev) => ({ ...prev, wishes: undefined }));
@@ -63,7 +57,7 @@ export const GuestbookCard: React.FC = () => {
       nextErrors.name = "Please enter your name.";
     }
     if (!trimmedWishes) {
-      nextErrors.wishes = "Please enter your wishes for the couple.";
+      nextErrors.wishes = "Please enter your blessings and wishes.";
     }
 
     if (nextErrors.name || nextErrors.wishes) {
@@ -96,7 +90,7 @@ export const GuestbookCard: React.FC = () => {
     }
 
     const whatsappText = [
-      `*Wedding Wishes for ${weddingData.couple.brideShort} & ${weddingData.couple.groomShort}* \u{1F90D}`,
+      `*Baptism Blessings for ${weddingData.couple.groomShort} & ${weddingData.couple.brideShort}* \u{1F90D}`,
       "",
       `*From:* ${trimmedName}`,
       "",
@@ -202,7 +196,7 @@ export const GuestbookCard: React.FC = () => {
                   if (e.target.value !== "" && !e.target.value.trim()) {
                     setErrors((prev) => ({
                       ...prev,
-                      wishes: "Please enter your wishes for the couple.",
+                      wishes: "Please enter your blessings and wishes.",
                     }));
                   }
                 }}
@@ -224,8 +218,8 @@ export const GuestbookCard: React.FC = () => {
               <button
                 type="button"
                 onClick={handleInsertWishSuggestion}
-                title="Insert a suggested wedding wish"
-                aria-label="Insert a suggested wedding wish"
+                title="Insert a suggested baptism blessing"
+                aria-label="Insert a suggested baptism blessing"
                 className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-[#FAF7F2] border border-[#C5A059]/40 text-[#3A2E2B] hover:bg-[#C5A059] hover:text-white transition-colors cursor-pointer shrink-0"
               >
                 <WandSparkles className="w-4 h-4" />

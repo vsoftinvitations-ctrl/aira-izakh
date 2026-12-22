@@ -63,7 +63,7 @@ export const Countdown: React.FC = () => {
             The Celebration Begins In
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl text-[#3A2E2B] font-semibold tracking-wide">
-            COUNTING DOWN TO OUR SPECIAL DAY
+            COUNTING DOWN TO THE HOLY BAPTISM
           </h2>
           <div className="w-16 h-[1px] bg-[#C5A059] mx-auto mt-4" />
         </motion.div>
@@ -80,17 +80,17 @@ export const Countdown: React.FC = () => {
             <div className="absolute inset-5 border border-[#C5A059]/15 rounded-lg pointer-events-none" />
 
             <p className="text-xs sm:text-sm tracking-[0.25em] text-[#C5A059] font-medium uppercase mb-3">
-              Happily Ever After! 🤍
+              Blessed Day! 🤍
             </p>
 
             <h3 className="font-calligraphy text-4xl sm:text-6xl text-[#3A2E2B] font-normal leading-tight mb-3">
-              {weddingData.couple.groomShort} &amp; {weddingData.couple.brideShort} are Married
+              {weddingData.couple.groomShort} &amp; {weddingData.couple.brideShort}
             </h3>
 
             <div className="w-12 h-[1px] bg-[#C5A059]/50 mx-auto my-4" />
 
             <p className="font-serif italic text-base sm:text-xl text-[#5C534E] tracking-wider font-light">
-              And so, their beautiful forever begins…
+              Blessed in Christ as their journey of faith begins…
             </p>
           </motion.div>
         ) : (

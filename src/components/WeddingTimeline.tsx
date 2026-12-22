@@ -17,7 +17,7 @@ export const WeddingTimeline: React.FC = () => {
             Schedule of Events
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl text-[#3A2E2B] font-semibold tracking-wide">
-            WEDDING DAY TIMELINE
+            BAPTISM DAY TIMELINE
           </h2>
           <div className="w-16 h-[1px] bg-[#C5A059] mx-auto mt-4" />
         </motion.div>

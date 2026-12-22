@@ -6,6 +6,7 @@ import { BibleVerse } from "./components/BibleVerse";
 import { InvitationMessage } from "./components/InvitationMessage";
 import { FamilySection } from "./components/FamilySection";
 import { WeddingCeremony } from "./components/WeddingCeremony";
+import { ReceptionSection } from "./components/ReceptionSection";
 import { WeddingTimeline } from "./components/WeddingTimeline";
 import { Countdown } from "./components/Countdown";
 import { Gallery } from "./components/Gallery";
@@ -43,7 +44,7 @@ export const App: React.FC = () => {
         <EnvelopeOpening onOpenComplete={() => setIsUnboxed(true)} />
       )}
 
-      {/* 2. MAIN WEDDING WEBSITE CONTENT (Pre-rendered for seamless, cinematic slow crossfade) */}
+      {/* 2. MAIN BAPTISM WEBSITE CONTENT (Pre-rendered for seamless, cinematic slow crossfade) */}
       <div className="min-h-screen">
         <main className="space-y-0">
           <InvitationCardReveal />
@@ -52,6 +53,7 @@ export const App: React.FC = () => {
           <InvitationMessage />
           <FamilySection />
           <WeddingCeremony />
+          <ReceptionSection />
           <WeddingTimeline />
           <Countdown />
           <Gallery />

@@ -12,12 +12,27 @@ export const InvitationMessage: React.FC = () => {
         transition={{ duration: 1 }}
         className="max-w-3xl mx-auto space-y-6"
       >
+        <p className="text-xs tracking-[0.3em] text-[#C5A059] font-semibold uppercase">
+          {weddingData.heading}
+        </p>
+
         <div className="inline-block w-12 h-[1px] bg-[#C5A059]" />
-        
-        <h2 className="font-serif text-2xl sm:text-4xl text-[#3A2E2B] font-light leading-relaxed">
-          {weddingData.message}
-        </h2>
-        
+
+        <div className="space-y-4">
+          {weddingData.message.map((paragraph, idx) => (
+            <p
+              key={idx}
+              className={
+                idx === 0
+                  ? "font-serif text-2xl sm:text-3xl text-[#3A2E2B] font-light leading-relaxed"
+                  : "font-serif text-lg sm:text-xl text-[#5C534E] font-light leading-relaxed"
+              }
+            >
+              {paragraph}
+            </p>
+          ))}
+        </div>
+
         <div className="inline-block w-12 h-[1px] bg-[#C5A059]" />
       </motion.div>
     </section>

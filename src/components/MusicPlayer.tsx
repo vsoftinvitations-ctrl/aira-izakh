@@ -60,7 +60,7 @@ export const MusicPlayer: React.FC<MusicPlayerProps> = ({ autoStart = false }) =
 
         {/* Status tooltip */}
         <span className="absolute right-14 whitespace-nowrap bg-[#3A2E2B] text-white text-[10px] tracking-wider uppercase py-1 px-2.5 rounded-sm opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none shadow-md">
-          {isPlaying ? "Pause Music" : "Play Wedding Audio"}
+          {isPlaying ? "Pause Music" : "Play Celebration Audio"}
         </span>
       </button>
     </div>
