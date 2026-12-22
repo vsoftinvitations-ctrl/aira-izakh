@@ -183,7 +183,7 @@ export const EnvelopeOpening: React.FC<EnvelopeOpeningProps> = ({
         <img
           src="/images/image copy.png"
           alt={`${weddingData.couple.groom} & ${weddingData.couple.bride}`}
-          className="w-full h-full object-cover object-top opacity-100 filter brightness-100 transition-all duration-500"
+          className="w-full h-full object-cover object-[center_42%] opacity-100 filter brightness-100 transition-all duration-500"
         />
         {/* Soft Bottom-Only Gradient Overlay (Top to middle is 100% clear; down side has soft fade for button & text) */}
         <div className="absolute inset-x-0 bottom-0 h-[45%] bg-gradient-to-b from-transparent via-[#FAF7F2]/40 to-[#FAF7F2]/90 pointer-events-none" />
@@ -263,7 +263,7 @@ export const EnvelopeOpening: React.FC<EnvelopeOpeningProps> = ({
               <img
                 src="/images/image copy.png"
                 alt="Shade"
-                className="w-full h-full object-cover object-[center_7%] opacity-45 filter contrast-110 brightness-105"
+                className="w-full h-full object-cover object-[center_45%] opacity-45 filter contrast-110 brightness-105"
               />
               <div className="absolute inset-0 bg-gradient-to-b from-[#FDFBF7]/50 via-[#FDFBF7]/20 to-[#FDFBF7]/55" />
             </div>
