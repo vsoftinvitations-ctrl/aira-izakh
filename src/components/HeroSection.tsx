@@ -5,6 +5,7 @@ import { weddingData } from "../data/weddingData";
 const heroImages = [
   { src: "/images/image copy 2.png", objectPosition: "object-[center_18%]" },
   { src: "/images/image copy 3.png", objectPosition: "object-[center_30%]" },
+  { src: "/images/image.png", objectPosition: "object-[center_22%]" },
 ];
 
 export const HeroSection: React.FC = () => {
